@@ -1,6 +1,6 @@
 # DPTE-FDCogNOMA
 
-MATLAB code for the paper "Deadline-Constrained Packet Transmission in Energy-Limited Full-Duplex Cognitive NOMA Networks" by T. N. Nguyen, T.-H. Vu, T. Hoang, and M. Voznak for possible publication in IEEE Internet of Things Joural.
+MATLAB code for the paper "Deadline-Constrained Packet Transmission in Energy-Limited Full-Duplex Cognitive NOMA Networks" by T. N. Nguyen, T.-H. Vu, T. Hoang, and M. Voznak for possible publication in IEEE Internet of Things Journal.
 
 The code computes the outage probabilities of the primary, secondary, and joint transmissions by the exact expressions, the high-SNR approximation, and Monte Carlo simulation.
 
